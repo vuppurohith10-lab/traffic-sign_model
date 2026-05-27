@@ -1,0 +1,66 @@
+🚦 Traffic Sign Detection and Motor Control System
+
+This project is a real-time traffic sign detection system using YOLOv8, Python, and Raspberry Pi.
+
+The camera detects traffic signs and sends the detected sign to Raspberry Pi.
+Raspberry Pi controls the motor speed and shows messages on the OLED display.
+
+📌 Features
+Real-time traffic sign detection
+Raspberry Pi motor speed control
+OLED display messages
+Socket communication between PC and Pi
+Potentiometer speed control
+Detection logging
+🧠 Detected Traffic Signs
+speedlimit
+slowdown
+crossing
+workinprogress
+⚙️ How It Works
+1️⃣ Image Collection
+
+Using OpenCV, images are collected from webcam and saved into:
+
+raw_images/
+2️⃣ YOLOv8 Detection
+
+The trained YOLOv8 model detects traffic signs from camera input.
+
+3️⃣ Socket Communication
+
+Detected labels are sent from PC to Raspberry Pi using TCP sockets.
+
+4️⃣ Raspberry Pi Control
+
+Raspberry Pi:
+
+Controls DC motor speed
+Reads potentiometer value using MCP3008
+Displays messages on OLED screen
+🚗 Motor Actions
+Traffic Sign	Action
+speedlimit	Speed set to 30%
+workinprogress	Speed reduced to 20%
+slowdown	Shows "Slow Down"
+crossing	Shows "Pedestrian"
+📂 Files
+main.py              # YOLOv8 detection
+limit.py             # Raspberry Pi motor control
+raw_images/          # Dataset images
+runs/                # YOLO training results
+detection_log.txt    # Detection logs
+🛠️ Technologies Used
+Python
+YOLOv8
+OpenCV
+Raspberry Pi
+Socket Programming
+OLED SSD1306
+Embedded Systems
+▶️ Run
+python main.py
+👨‍💻 Author
+Rohith Vuppu
+
+Embedded Systems | Machine Learning | Raspberry Pi
