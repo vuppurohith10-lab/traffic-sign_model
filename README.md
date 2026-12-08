@@ -63,8 +63,8 @@ The custom dataset contains five traffic sign classes.
 | 0 | SPEED_LIMIT | Reduce vehicle speed |
 | 1 | NO_ENTRY | Stop the vehicle |
 | 2 | PEDESTRIAN_CROSSING | Slow down |
-| 3 | SLIPPERY_ROAD | Reduce speed for safety |
-| 4 | SCHOOL_ZONE | Maintain reduced speed |
+| 3 | SPEED BUMP| Reduce speed for safety |
+| 4 | STOP | Maintain reduced speed |
 
 ## Technology Stack
 
