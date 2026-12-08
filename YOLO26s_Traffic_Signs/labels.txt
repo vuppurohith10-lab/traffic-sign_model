@@ -1,0 +1,5 @@
+speed_limit
+pedestrian_crossing
+no_entry
+speed_bump
+stop

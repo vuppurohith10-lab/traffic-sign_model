@@ -1,1 +1,7 @@
-.venv/*
+.venv/*traffic-env/
+__pycache__/
+*.pyc
+detection_log.txt
+latest.txt
+latest_detection.json
+.env
